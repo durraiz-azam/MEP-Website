@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { downloads, getDownload } from "@/lib/content/downloads";
+import { withBasePath } from "@/lib/paths";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -29,7 +30,7 @@ export default async function DownloadDetailPage({ params }: Props) {
       <h1 className="mt-3 text-3xl font-semibold">{item.title}</h1>
       <p className="mt-3 text-muted">{item.description}</p>
       <a
-        href={item.file}
+        href={withBasePath(item.file)}
         className="mt-8 inline-flex rounded-full bg-steel px-5 py-2.5 text-sm font-semibold text-white"
       >
         Download {item.format}

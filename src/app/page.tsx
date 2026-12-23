@@ -4,6 +4,7 @@ import { articles } from "@/lib/content/articles";
 import { calculators } from "@/lib/content/calculators";
 import { categories } from "@/lib/content/categories";
 import { downloads } from "@/lib/content/downloads";
+import { withBasePath } from "@/lib/paths";
 import { site } from "@/lib/site";
 
 export default function HomePage() {
@@ -34,7 +35,7 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-          <form action="/search" className="rounded-3xl bg-paper p-6 text-ink">
+          <form action={withBasePath("/search")} className="rounded-3xl bg-paper p-6 text-ink">
             <p className="text-sm font-semibold">Search the toolkit</p>
             <input
               name="q"

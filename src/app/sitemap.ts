@@ -5,6 +5,8 @@ import { categories } from "@/lib/content/categories";
 import { downloads } from "@/lib/content/downloads";
 import { site } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
