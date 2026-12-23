@@ -1,0 +1,9 @@
+Item,Value,Unit,Remarks
+Static lift,,m,
+Straight pipe friction,,m,
+Fittings allowance,,%,
+Residual pressure,,kPa,
+Total head,,m,
+Design flow,,L/s,
+Pump efficiency,,,
+Selected duty,,m at L/s,
